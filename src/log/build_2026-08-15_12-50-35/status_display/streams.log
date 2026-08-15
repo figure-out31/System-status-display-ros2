@@ -1,0 +1,50 @@
+[0.018s] Invoking command in '/home/hxros2/chapt3/topic_practice_ws/src/build/status_display': AMENT_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:/home/hxros2/chapt3/topic_Ws/src/install/demo_cpp_topic:/home/hxros2/chapt3/topic_Ws/src/install/demo_ptython_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hxros2/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/hxros2/chapt3/topic_practice_ws/src/install/status_display
+[0.103s] -- The C compiler identification is GNU 11.4.0
+[0.185s] -- The CXX compiler identification is GNU 11.4.0
+[0.195s] -- Detecting C compiler ABI info
+[0.274s] -- Detecting C compiler ABI info - done
+[0.277s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.277s] -- Detecting C compile features
+[0.278s] -- Detecting C compile features - done
+[0.280s] -- Detecting CXX compiler ABI info
+[0.366s] -- Detecting CXX compiler ABI info - done
+[0.372s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.372s] -- Detecting CXX compile features
+[0.372s] -- Detecting CXX compile features - done
+[0.375s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.532s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.612s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.655s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.662s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.669s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.680s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.693s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.756s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.761s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.868s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.893s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.933s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.948s] -- Looking for pthread.h
+[1.026s] -- Looking for pthread.h - found
+[1.027s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.100s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.102s] -- Found Threads: TRUE  
+[1.165s] -- Found status_interfaces: 0.0.0 (/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake)
+[1.186s] [31mCMake Error at /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake:28 (find_package):
+[1.187s]   Could not find a package configuration file provided by "Qt5widgets" with
+[1.187s]   any of the following names:
+[1.187s] 
+[1.187s]     Qt5widgetsConfig.cmake
+[1.187s]     qt5widgets-config.cmake
+[1.187s] 
+[1.187s]   Add the installation prefix of "Qt5widgets" to CMAKE_PREFIX_PATH or set
+[1.187s]   "Qt5widgets_DIR" to a directory containing one of the above files.  If
+[1.187s]   "Qt5widgets" provides a separate development package or SDK, be sure it has
+[1.187s]   been installed.
+[1.190s] Call Stack (most recent call first):
+[1.190s]   CMakeLists.txt:12 (find_package)
+[1.190s] 
+[1.191s] [0m
+[1.191s] -- Configuring incomplete, errors occurred!
+[1.191s] See also "/home/hxros2/chapt3/topic_practice_ws/src/build/status_display/CMakeFiles/CMakeOutput.log".
+[1.200s] Invoked command in '/home/hxros2/chapt3/topic_practice_ws/src/build/status_display' returned '1': AMENT_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:/home/hxros2/chapt3/topic_Ws/src/install/demo_cpp_topic:/home/hxros2/chapt3/topic_Ws/src/install/demo_ptython_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hxros2/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/hxros2/chapt3/topic_practice_ws/src/install/status_display

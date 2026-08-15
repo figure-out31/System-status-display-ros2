@@ -1,0 +1,38 @@
+[0.540s] Invoking command in '/home/hxros2/chapt3/topic_practice_ws/src/status_publisher': AMENT_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages:/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/status_publisher build --build-base /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build install --record /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/install.log --install-scripts $base/lib/status_publisher --single-version-externally-managed install_data
+[0.719s] running egg_info
+[0.719s] creating ../build/status_publisher/status_publisher.egg-info
+[0.720s] writing ../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[0.720s] writing dependency_links to ../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[0.720s] writing entry points to ../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[0.721s] writing requirements to ../build/status_publisher/status_publisher.egg-info/requires.txt
+[0.721s] writing top-level names to ../build/status_publisher/status_publisher.egg-info/top_level.txt
+[0.721s] writing manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[0.722s] reading manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[0.723s] adding license file 'LICENSE'
+[0.723s] writing manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[0.723s] running build
+[0.723s] running build_py
+[0.723s] creating /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build
+[0.723s] creating /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build/lib
+[0.723s] creating /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher
+[0.723s] copying status_publisher/sys_status_pub.py -> /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher
+[0.723s] copying status_publisher/__init__.py -> /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher
+[0.724s] running install
+[0.724s] running install_lib
+[0.724s] creating /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[0.725s] copying /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[0.725s] copying /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher/__init__.py -> /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[0.725s] byte-compiling /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[0.726s] byte-compiling /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher/__init__.py to __init__.cpython-310.pyc
+[0.726s] running install_data
+[0.726s] creating /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index
+[0.726s] creating /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index/resource_index
+[0.726s] creating /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index/resource_index/packages
+[0.727s] copying resource/status_publisher -> /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index/resource_index/packages
+[0.727s] copying package.xml -> /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher
+[0.727s] running install_egg_info
+[0.728s] Copying ../build/status_publisher/status_publisher.egg-info to /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[0.729s] running install_scripts
+[0.747s] Installing sys_status_pub script to /home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/status_publisher
+[0.748s] writing list of installed files to '/home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/install.log'
+[0.774s] Invoked command in '/home/hxros2/chapt3/topic_practice_ws/src/status_publisher' returned '0': AMENT_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hxros2/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages:/home/hxros2/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/status_publisher build --build-base /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/build install --record /home/hxros2/chapt3/topic_practice_ws/src/build/status_publisher/install.log --install-scripts $base/lib/status_publisher --single-version-externally-managed install_data
